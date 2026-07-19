@@ -15,7 +15,7 @@ public class JournalEntryService {
     @Autowired
     private JournalEntryRepo journalEntryRepo;
 
-    public void saveEntry(JournalEntry journalEntry){
+    public void saveEntry(JournalEntry journalEntry, String user){
         journalEntryRepo.save(journalEntry);
     }
     public List<JournalEntry> getAll(){
