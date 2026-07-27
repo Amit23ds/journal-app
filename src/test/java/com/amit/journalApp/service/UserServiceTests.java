@@ -10,9 +10,11 @@ public class UserServiceTests {
 
     @Test
     public void testFindByUsername() {
-        Assertions.assertAll(4,
-                () -> Assertions.assertThrows(IllegalArgumentException.class, () -> {
-                    userService.findByUsername("journey");
-                });
+        Assertions.assertThrows(
+                IllegalArgumentException.class,
+                () -> userService.findByUsername("journey")
+        );
+
+
     }
 }
