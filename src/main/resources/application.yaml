@@ -4,7 +4,6 @@ spring:
 
   data:
     mongodb:
-      host: localhost
-      port: 27017
+      uri: mongodb+srv://yadavsahab248_db_user:<db_password>@cluster0.ysoe3fl.mongodb.net/?appName=Cluster0
       database: journaldb
       auto-index-creation: true

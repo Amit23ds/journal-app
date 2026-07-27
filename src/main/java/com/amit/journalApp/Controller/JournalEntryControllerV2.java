@@ -59,14 +59,14 @@ public class JournalEntryControllerV2 {
         return true;
     }
 
-    @PutMapping("id/{id}")
-    public JournalEntry updateEntry(@PathVariable ObjectId id,@RequestBody JournalEntry newEntry) {
-        JournalEntry old = journalEntryService.getEntryById(id).orElse(null);
-        if(old != null) {
-            old.setTitle(newEntry.getTitle() !=null && !newEntry.getTitle().equals("") ? newEntry.getTitle(): old.getTitle());
-            old.setContent(newEntry.getContent() !=null && !newEntry.getContent().equals("") ? newEntry.getContent(): old.getContent());
-        }
-        journalEntryService.saveEntry(old, user);
-        return old;
-    }
+//    @PutMapping("id/{id}")
+//    public JournalEntry updateEntry(@PathVariable ObjectId id,@RequestBody JournalEntry newEntry) {
+//        JournalEntry old = journalEntryService.getEntryById(id).orElse(null);
+//        if(old != null) {
+//            old.setTitle(newEntry.getTitle() !=null && !newEntry.getTitle().equals("") ? newEntry.getTitle(): old.getTitle());
+//            old.setContent(newEntry.getContent() !=null && !newEntry.getContent().equals("") ? newEntry.getContent(): old.getContent());
+//        }
+//        journalEntryService.saveEntry(old, user);
+//        return old;
+//    }
 }
